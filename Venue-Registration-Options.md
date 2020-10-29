@@ -5,12 +5,14 @@ There are 4 options for delegate registration and entry:
 The venue is open and anyone with a link to the venue can access the open rooms
 
 ## Simple
+### Collect information about guests
 Guests are prompted to enter their name and email address in order to access the venue
 The information collected about a guest can be tailored to the event
 
 ## Signup
-### Any delegate can sign up to the event
+### Events with account sign up
 delegates have to create an account but do not require a ticket or manager approval to access the venue
 
 ## Moderated
+### Ticketed or Managed events
 Delegates create an account and require either a ticket or approval by a manger in order to enter the venue
