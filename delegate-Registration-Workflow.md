@@ -1,1 +1,1 @@
-![](dd_registration_in_progress.png)
+![](https://github.com/ofilms-gareth/digitaldelegate/blob/main/dd_registration_in_progress.png)
