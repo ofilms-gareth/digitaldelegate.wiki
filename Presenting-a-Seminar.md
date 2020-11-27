@@ -8,6 +8,10 @@ To start presenting, click Start.  digital delegate will broadcast your video an
 
 Click Share Screen to choose to share your screen.
 
+!Choose what to present
+!If you are presenting an application window, this window will take focus.
+To continue to see the video preview, make the presentation window smaller
+
 Click Share Screen again to stop sharing your screen.
 
 Click Stop to stop presenting.
