@@ -1,0 +1,1 @@
+Hides user tab from statistics and displaying on page, eg. user list and number of people in a room
