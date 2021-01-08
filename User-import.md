@@ -1,1 +1,1 @@
-public class UserCSV { [Optional] public string UserName { get; set; } public string FullName { get; set; } public string Email { get; set; } [Optional] public string PhoneNumber { get; set; } [Optional] public string Locale { get; set; } [Optional] public string Roles { get; set; } [Optional] public string Tags { get; set; } }
+[Optional] UserName, FullName, Email, [Optional] PhoneNumber, [Optional] Locale, [Optional] Roles, [Optional] Tags
